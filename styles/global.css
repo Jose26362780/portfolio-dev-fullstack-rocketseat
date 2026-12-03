@@ -34,8 +34,10 @@
 
 body {
   font: var(--text);
-  background-color: var(--base-color-gray-light-dark);
+  background-color: var(--base-color-gray-dark-100);
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 h1,

@@ -1,3 +1,160 @@
 .grid-header {
-  background: #0d0e11 url("../assets/Background_Intro.png") center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(3.5rem, 8vw, 6rem) 1.5rem;
+
+  background: #16181d url("../assets/Background_Intro.png") center / cover
+    no-repeat;
+  text-align: center;
+}
+
+/* Foto de perfil com borda vermelha */
+.logo {
+  position: relative;
+  border: 3px solid #5b21b6;
+  border-radius: 50%;
+}
+
+.logo .profile-image {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo .code-icon {
+  position: absolute;
+  right: -0.4rem;
+  bottom: -0.5rem;
+  width: 50px;
+  height: auto;
+  max-width: none;
+}
+
+/* Textos do cabeçalho */
+.text-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.text-header .saudacao {
+  font: 400 clamp(0.875rem, 1.46vw, 1.25rem) / 1.2
+    var(--font-family-inconsolata);
+  color: var(--base-color-gray-light-500);
+}
+
+.text-header .saudacao span {
+  color: #b68dff;
+}
+
+.text-header h1 {
+  font: 700 clamp(2rem, 4.1vw, 3.5rem) / 120% var(--font-family-asap);
+  letter-spacing: -0.02em;
+  color: var(--base-color-600);
+}
+
+.text-header .descricao {
+  max-width: 44rem;
+  margin-top: 0.5rem;
+
+  font: 400 0.875rem / 150% var(--font-family-maven);
+  color: var(--base-color-gray-midle-400);
+}
+
+/* Tecnologias */
+.grid-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+
+  max-width: 52rem;
+}
+
+.label-tecnologias {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background-color: var(--base-color-gray-light-dark-300);
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.label-tecnologias:hover {
+  background-color: #343842;
+  transform: translateY(-2px);
+}
+
+.label-tecnologias img {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.label-tecnologias p {
+  font: 500 0.875rem / 1.2 var(--font-family-maven);
+  color: var(--base-color-gray-light-500);
+}
+
+/* Seta para rolar a página */
+.grid-header .icon {
+  animation: flutuar 1.8s ease-in-out infinite;
+}
+
+.grid-header .icon img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@keyframes flutuar {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(0.5rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-header {
+    gap: 2.5rem;
+    padding: 4rem 1.25rem;
+  }
+
+  .logo .profile-image {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .logo .code-icon {
+    right: -0.5rem;
+    bottom: -0.25rem;
+    width: 30px;
+    height: auto;
+  }
+
+  .text-header .descricao {
+    font-size: 0.8125rem;
+  }
+
+  .label-tecnologias {
+    padding: 0.4rem 0.75rem;
+  }
+
+  .label-tecnologias p {
+    font-size: 0.8125rem;
+  }
 }
