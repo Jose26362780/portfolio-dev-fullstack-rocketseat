@@ -1,0 +1,57 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-family-asap: "Asap", sans-serif;
+  --font-family-inconsolata: "Inconsolata", monospace;
+  --font-family-maven: "Maven Pro", sans-serif;
+
+  --main-color-red: #e3646e;
+  --main-color-purple: #bb72e9;
+  --main-color-blue: #3996db;
+  --main-color-green: #82bc4f;
+  --main-color-yellow: #eabd5f;
+
+  --base-color-600: #e2e4e9;
+  --base-color-gray-dark-100: #0d0e11;
+  --base-color-gray-midle-dark-200: #16181d;
+  --base-color-gray-light-dark-300: #292c34;
+  --base-color-gray-midle-400: #878ea1;
+  --base-color-gray-light-500: #c0c4ce;
+  --base-color-gray-lightest: rgb(226, 228, 233, 0.1);
+
+  --text-title-lg: 700 3.5rem/120% var(--font-family-asap);
+  --text-title-md: 700 1.5rem/120% var(--font-family-asap);
+  --text-title-sm: 700 1rem/120% var(--font-family-asap);
+  --text-subtitle: 400 1.25rem/120% var(--font-family-inconsolata);
+  --text: 400 1rem/120% var(--font-family-maven);
+  --text-md: 400 1rem/140% var(--font-family-maven);
+  --text-sm: 400 0.875rem/140% var(--font-family-maven);
+}
+
+body {
+  font: var(--text);
+  background-color: var(--base-color-gray-light-dark);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  text-align: center;
+  color: var(--base-color-600);
+}
+
+p {
+  color: var(--base-color-gray-light-500);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
