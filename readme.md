@@ -21,8 +21,7 @@ O projeto também utiliza Font Awesome e Google Fonts por meio de CDN.
 - Grade com projetos desenvolvidos durante a formação
 - Seção de serviços oferecidos
 - Links e formas de contato
-- Layout com identidade visual baseada em backgrounds personalizados
-- Estrutura responsiva preparada para diferentes tamanhos de tela
+- Layout responsivo com identidade visual baseada em backgrounds personalizados
 
 ## Como executar
 
@@ -70,6 +69,7 @@ A página utiliza uma arquitetura simples e organizada por responsabilidades:
 - `styles/` separa os estilos entre configuração global, cabeçalho e seções.
 - `assets/` mantém centralizados os recursos visuais.
 - Cada projeto é representado por um card com imagem, título e descrição.
+- A raiz usa `font-size: 62.5%`, então `1rem` equivale a 10px na configuração padrão do navegador; as medidas dos estilos são definidas em `rem`.
 
 ## Principais aprendizados
 

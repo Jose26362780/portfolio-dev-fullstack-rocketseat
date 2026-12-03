@@ -4,42 +4,42 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
-  padding: 5rem 1rem;
+  gap: 1.2rem;
+  padding: 8rem 1.6rem;
   text-align: center;
   background: #0d0e11 url("../assets/Background_Contacts.png") center / cover no-repeat;
 }
 
 .contato-grid h5 {
-  font: 400 24px/1.2 var(--font-family-inconsolata);
+  font: 400 2.4rem/1.2 var(--font-family-inconsolata);
   color: var(--main-color-purple);
 }
 
 .contato-grid h2 {
-  font: 700 29px/1.2 var(--font-family-asap);
+  font: 700 2.9rem/1.2 var(--font-family-asap);
   color: var(--base-color-600);
 }
 
 .contato-grid > span {
-  width: min(100%, 42rem);
-  margin-bottom: 1.25rem;
+  width: min(100%, 67.2rem);
+  margin-bottom: 2rem;
   font: var(--text-md);
   color: var(--base-color-gray-light-500);
 }
 
 .lista-contatos {
   display: grid;
-  gap: 0.75rem;
-  width: min(100%, 25rem);
+  gap: 1.2rem;
+  width: min(100%, 40rem);
 }
 
 .contato-item {
   display: flex;
-  height: 4.375rem;
+  height: 7rem;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.875rem 1rem;
-  border-radius: 0.5rem;
+  gap: 1.2rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: 0.8rem;
   background-color: var(--base-color-gray-light-dark-300);
   text-decoration: none;
   transition:
@@ -48,22 +48,22 @@
 }
 
 .contato-item > img:not(.arrow-icon) {
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 2.4rem;
+  height: 2.4rem;
   flex: 0 0 auto;
 }
 
 .contato-item p {
   flex: 1;
   color: var(--base-color-gray-light-500);
-  font: 400 0.875rem/1.4 var(--font-family-maven);
+  font: 400 1.4rem/1.4 var(--font-family-maven);
   text-align: left;
 }
 
 .contato-item .arrow-icon {
   display: block;
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 2.4rem;
+  height: 2.4rem;
   margin-left: auto;
   background-color: var(--main-color-blue);
   mask: url("../assets/icons/ArrowUpRight.svg") center / contain no-repeat;
@@ -74,49 +74,49 @@
 
 .contato-item:hover {
   filter: brightness(1.1);
-  transform: translateY(-2px);
+  transform: translateY(-0.2rem);
 }
 
 .contato-item:hover .arrow-icon {
-  transform: translate(2px, -2px);
+  transform: translate(0.2rem, -0.2rem);
 }
 
 .contato-item:focus-visible {
-  outline: 2px solid var(--main-color-blue);
-  outline-offset: 3px;
+  outline: 0.2rem solid var(--main-color-blue);
+  outline-offset: 0.3rem;
 }
 
 .grid-trabalhos {
   width: 100%;
-  padding: 4.5rem 1rem 5rem;
+  padding: 7.2rem 1.6rem 8rem;
   background-color: var(--base-color-gray-midle-dark-200);
 }
 
 .trabalhos-header {
-  width: min(100%, 51rem);
+  width: min(100%, 81.6rem);
   display: grid;
-  gap: 0.5rem;
-  margin-bottom: 2.5rem;
+  gap: 0.8rem;
+  margin-bottom: 4rem;
   margin-inline: auto;
   text-align: center;
 }
 
 .trabalhos-header h4 {
-  font: 400 24px/1.2 var(--font-family-inconsolata);
+  font: 400 2.4rem/1.2 var(--font-family-inconsolata);
   color: var(--main-color-red);
 }
 
 .trabalhos-header h2 {
-  font: 700 29px/1.2 var(--font-family-asap);
+  font: 700 2.9rem/1.2 var(--font-family-asap);
   color: var(--base-color-600);
 }
 
 .lista-projetos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 380px));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 38rem), 1fr));
   justify-content: center;
-  gap: 2.5rem;
-  width: min(100%, 80rem);
+  gap: 4rem;
+  width: min(100%, 128rem);
   margin-inline: auto;
 }
 
@@ -124,12 +124,12 @@
   display: flex;
   width: 100%;
   height: auto;
-  min-height: 360px;
+  min-height: 36rem;
   min-width: 0;
   flex-direction: column;
-  gap: 1rem;
-  padding: 1rem;
-  border-radius: 0.75rem;
+  gap: 1.6rem;
+  padding: 1.6rem;
+  border-radius: 1.2rem;
   background-color: var(--base-color-gray-light-dark-300);
 }
 
@@ -139,7 +139,7 @@
 
 .projeto--animavel {
   opacity: 0;
-  transform: translateY(1rem);
+  transform: translateY(1.6rem);
   transition:
     opacity 0.7s ease,
     transform 0.7s ease;
@@ -152,67 +152,65 @@
 
 .projeto img {
   width: 100%;
-  height: clamp(8rem, 40vw, 10rem);
+  height: clamp(12.8rem, 40vw, 16rem);
   flex: 0 0 auto;
-  border-radius: 0.5rem;
+  border-radius: 0.8rem;
   object-fit: cover;
 }
 
 .projeto h5 {
-  font: 600 1.125rem/1.3 var(--font-family-asap);
+  font: 600 1.8rem/1.3 var(--font-family-asap);
   color: var(--base-color-600);
 }
 
 .projeto p {
-  font: 400 1rem/1.4 var(--font-family-maven);
+  font: 400 1.6rem/1.4 var(--font-family-maven);
   color: var(--base-color-gray-light-500);
 }
 
 .grid-servicos {
   width: 100%;
-  padding: 4.5rem 1rem 5rem;
+  padding: 7.2rem 1.6rem 8rem;
   background-color: var(--base-color-gray-dark-100);
 }
 
 .servicos-header {
   display: grid;
-  gap: 0.5rem;
-  margin-bottom: 2.5rem;
+  gap: 0.8rem;
+  margin-bottom: 4rem;
   text-align: center;
 }
 
 .servicos-header h4 {
-  font: 400 24px/1.2 var(--font-family-inconsolata);
+  font: 400 2.4rem/1.2 var(--font-family-inconsolata);
   color: var(--main-color-red);
 }
 
 .servicos-header h2 {
-  font: 700 29px/1.2 var(--font-family-asap);
+  font: 700 2.9rem/1.2 var(--font-family-asap);
   color: var(--base-color-600);
 }
 
 .lista-servicos {
   display: grid;
-  grid-template-columns: repeat(5, minmax(12rem, 1fr));
-  gap: 1.25rem;
-  width: min(100%, 80rem);
-  overflow-x: auto;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 2rem;
+  width: min(100%, 128rem);
   margin-inline: auto;
-  padding-bottom: 0.75rem;
 }
 
 .servico {
   display: block;
   min-width: 0;
-  padding: 1rem;
-  border: 1px solid var(--base-color-gray-midle-dark-200);
-  border-radius: 0.75rem;
+  padding: 1.6rem;
+  border: 0.1rem solid var(--base-color-gray-midle-dark-200);
+  border-radius: 1.2rem;
 }
 
 .servico-icone {
   display: block;
-  width: 2rem;
-  height: 2rem;
+  width: 3.2rem;
+  height: 3.2rem;
 }
 
 .servico-icone--web,
@@ -257,7 +255,7 @@
 }
 
 .servico-icone + h5 {
-  margin-top: 0.75rem;
+  margin-top: 1.2rem;
 }
 
 .servico h5 {
@@ -267,7 +265,7 @@
 }
 
 .servico h5 + p {
-  margin-top: 0.75rem;
+  margin-top: 1.2rem;
 }
 
 .servico p {
@@ -293,20 +291,16 @@
   }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 35em) {
   .contato-grid {
-    padding-block: 3.5rem 4rem;
+    padding-block: 5.6rem 6.4rem;
   }
 
   .grid-trabalhos {
-    padding-block: 3.5rem 4rem;
+    padding-block: 5.6rem 6.4rem;
   }
 
   .grid-servicos {
-    padding-block: 3.5rem 4rem;
-  }
-
-  .lista-projetos {
-    grid-template-columns: minmax(0, min(100%, 380px));
+    padding-block: 5.6rem 6.4rem;
   }
 }

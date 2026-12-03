@@ -5,6 +5,8 @@
 }
 
 :root {
+  font-size: 62.5%;
+
   --font-family-asap: "Asap", sans-serif;
   --font-family-inconsolata: "Inconsolata", monospace;
   --font-family-maven: "Maven Pro", sans-serif;
@@ -23,13 +25,13 @@
   --base-color-gray-light-500: #c0c4ce;
   --base-color-gray-lightest: rgb(226, 228, 233, 0.1);
 
-  --text-title-lg: 700 3.5rem/120% var(--font-family-asap);
-  --text-title-md: 700 1.5rem/120% var(--font-family-asap);
-  --text-title-sm: 700 1rem/120% var(--font-family-asap);
-  --text-subtitle: 400 1.25rem/120% var(--font-family-inconsolata);
-  --text: 400 1rem/120% var(--font-family-maven);
-  --text-md: 400 1rem/140% var(--font-family-maven);
-  --text-sm: 400 0.875rem/140% var(--font-family-maven);
+  --text-title-lg: 700 5.6rem/120% var(--font-family-asap);
+  --text-title-md: 700 2.4rem/120% var(--font-family-asap);
+  --text-title-sm: 700 1.6rem/120% var(--font-family-asap);
+  --text-subtitle: 400 2rem/120% var(--font-family-inconsolata);
+  --text: 400 1.6rem/120% var(--font-family-maven);
+  --text-md: 400 1.6rem/140% var(--font-family-maven);
+  --text-sm: 400 1.4rem/140% var(--font-family-maven);
 }
 
 body {
