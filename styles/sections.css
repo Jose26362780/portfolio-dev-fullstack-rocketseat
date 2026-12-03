@@ -84,6 +84,113 @@
   color: var(--base-color-gray-light-500);
 }
 
+.grid-servicos {
+  width: 100%;
+  padding: 4.5rem 1rem 5rem;
+  background-color: var(--base-color-gray-dark-100);
+}
+
+.servicos-header {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.servicos-header h4 {
+  font: 400 24px/1.2 var(--font-family-inconsolata);
+  color: var(--main-color-red);
+}
+
+.servicos-header h2 {
+  font: 700 29px/1.2 var(--font-family-asap);
+  color: var(--base-color-600);
+}
+
+.lista-servicos {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(12rem, 1fr));
+  gap: 1.25rem;
+  width: min(100%, 80rem);
+  overflow-x: auto;
+  margin-inline: auto;
+  padding-bottom: 0.75rem;
+}
+
+.servico {
+  display: block;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--base-color-gray-midle-dark-200);
+  border-radius: 0.75rem;
+}
+
+.servico-icone {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+}
+
+.servico-icone--web,
+.servico-icone--api,
+.servico-icone--seo,
+.servico-icone--hosting {
+  background-color: var(--icone-servico-cor);
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+}
+
+.servico-icone--web {
+  --icone-servico-cor: var(--main-color-blue);
+
+  mask-image: url("../assets/icons/pc-coding.svg");
+  -webkit-mask-image: url("../assets/icons/pc-coding.svg");
+}
+
+.servico-icone--api {
+  --icone-servico-cor: var(--main-color-yellow);
+
+  mask-image: url("../assets/icons/HardDrives.svg");
+  -webkit-mask-image: url("../assets/icons/HardDrives.svg");
+}
+
+.servico-icone--seo {
+  --icone-servico-cor: var(--main-color-green);
+
+  mask-image: url("../assets/icons/seo-monitoring.svg");
+  -webkit-mask-image: url("../assets/icons/seo-monitoring.svg");
+}
+
+.servico-icone--hosting {
+  --icone-servico-cor: var(--main-color-red);
+
+  mask-image: url("../assets/icons/internet.svg");
+  -webkit-mask-image: url("../assets/icons/internet.svg");
+}
+
+.servico-icone + h5 {
+  margin-top: 0.75rem;
+}
+
+.servico h5 {
+  font: var(--text-title-sm);
+  color: var(--base-color-600);
+  text-align: left;
+}
+
+.servico h5 + p {
+  margin-top: 0.75rem;
+}
+
+.servico p {
+  font: var(--text-sm);
+  color: var(--base-color-gray-midle-400);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .projeto--animavel {
     opacity: 1;
@@ -94,6 +201,10 @@
 
 @media (max-width: 560px) {
   .grid-trabalhos {
+    padding-block: 3.5rem 4rem;
+  }
+
+  .grid-servicos {
     padding-block: 3.5rem 4rem;
   }
 

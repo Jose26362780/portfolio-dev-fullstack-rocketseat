@@ -291,49 +291,58 @@
 
     <!-- Meus Serviços -->
 
-    <section class="grid-servicos">
-      <h4>Meu Serviço</h4>
-      <h2>Como posso ajudar o seu negócio</h2>
+    <section class="grid-servicos" aria-labelledby="servicos-title">
+      <header class="servicos-header">
+        <h4>Meus serviços</h4>
+        <h2 id="servicos-title">Como posso ajudar o seu negócio</h2>
+      </header>
 
-      <div class="servico">
-        <img src="./assets/icons/figma.svg" alt="icone de figma" />
-        <h5>Prototipagem e Design</h5>
-        <p>
-          Criação de interfaces UI e experiências UX utilizando Figma para
-          desenvolver wireframes, protótipos interativos e layouts modernos,
-          intuitivos e responsivos.
-        </p>
-      </div>
+      <div class="lista-servicos">
+        <article class="servico">
+          <img
+            class="servico-icone"
+            src="./assets/icons/figma.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <h5>Prototipagem e Design</h5>
+          <p>
+            Criação de interfaces UI e experiências UX utilizando Figma para
+            desenvolver wireframes, protótipos interativos e layouts modernos,
+            intuitivos e responsivos.
+          </p>
+        </article>
 
-      <div class="servico">
-        <img src="./assets/icons/pc-coding.svg" alt="icone de pc" />
-        <h5>Desenvolvimento de Websites e Portfólios profissionais</h5>
-        <p>Desenvolvimento de interfaces, prototipagem, deploy e hospedagem</p>
-      </div>
+        <article class="servico">
+          <span class="servico-icone servico-icone--web" aria-hidden="true"></span>
+          <h5>Desenvolvimento de Websites e Portfólios profissionais</h5>
+          <p>Desenvolvimento de interfaces, prototipagem, deploy e hospedagem</p>
+        </article>
 
-      <div class="servico">
-        <img src="./assets/icons/HardDrives.svg" alt="icone de dispositivo" />
-        <h5>API e Banco de Dados</h5>
-        <p>Criação de serviços do Sistema toda a regra de negocio</p>
-      </div>
+        <article class="servico">
+          <span class="servico-icone servico-icone--api" aria-hidden="true"></span>
+          <h5>API e Banco de Dados</h5>
+          <p>Criação de serviços do Sistema toda a regra de negocio</p>
+        </article>
 
-      <div class="servico">
-        <img src="./assets/icons/seo-monitoring.svg" alt="icone de SEO" />
-        <h5>SEO e Deploy</h5>
-        <p>
-          Aplicação de boas práticas de SEO, otimização de performance,
-          configuração de metadados e deploy de aplicações em ambientes de
-          produção.
-        </p>
-      </div>
+        <article class="servico">
+          <span class="servico-icone servico-icone--seo" aria-hidden="true"></span>
+          <h5>SEO e Deploy</h5>
+          <p>
+            Aplicação de boas práticas de SEO, otimização de performance,
+            configuração de metadados e deploy de aplicações em ambientes de
+            produção.
+          </p>
+        </article>
 
-      <div class="servico">
-        <img src="./assets/icons/internet.svg" alt="icone de internet" />
-        <h5>Hospedagem e Dominío</h5>
-        <p>
-          Configuração de hospedagem, registro de domínios e publicação de
-          aplicações web, garantindo acessibilidade e disponibilidade online.
-        </p>
+        <article class="servico">
+          <span class="servico-icone servico-icone--hosting" aria-hidden="true"></span>
+          <h5>Hospedagem e Dominío</h5>
+          <p>
+            Configuração de hospedagem, registro de domínios e publicação de
+            aplicações web, garantindo acessibilidade e disponibilidade online.
+          </p>
+        </article>
       </div>
     </section>
 
