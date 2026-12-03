@@ -1,5 +1,89 @@
 .contato-grid {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 5rem 1rem;
+  text-align: center;
   background: #0d0e11 url("../assets/Background_Contacts.png") center / cover no-repeat;
+}
+
+.contato-grid h5 {
+  font: 400 24px/1.2 var(--font-family-inconsolata);
+  color: var(--main-color-purple);
+}
+
+.contato-grid h2 {
+  font: 700 29px/1.2 var(--font-family-asap);
+  color: var(--base-color-600);
+}
+
+.contato-grid > span {
+  width: min(100%, 42rem);
+  margin-bottom: 1.25rem;
+  font: var(--text-md);
+  color: var(--base-color-gray-light-500);
+}
+
+.lista-contatos {
+  display: grid;
+  gap: 0.75rem;
+  width: min(100%, 25rem);
+}
+
+.contato-item {
+  display: flex;
+  height: 4.375rem;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--base-color-gray-light-dark-300);
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    filter 180ms ease;
+}
+
+.contato-item > img:not(.arrow-icon) {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: 0 0 auto;
+}
+
+.contato-item p {
+  flex: 1;
+  color: var(--base-color-gray-light-500);
+  font: 400 0.875rem/1.4 var(--font-family-maven);
+  text-align: left;
+}
+
+.contato-item .arrow-icon {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-left: auto;
+  background-color: var(--main-color-blue);
+  mask: url("../assets/icons/ArrowUpRight.svg") center / contain no-repeat;
+  -webkit-mask: url("../assets/icons/ArrowUpRight.svg") center / contain
+    no-repeat;
+  transition: transform 180ms ease;
+}
+
+.contato-item:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.contato-item:hover .arrow-icon {
+  transform: translate(2px, -2px);
+}
+
+.contato-item:focus-visible {
+  outline: 2px solid var(--main-color-blue);
+  outline-offset: 3px;
 }
 
 .grid-trabalhos {
@@ -197,9 +281,23 @@
     transform: none;
     transition: none;
   }
+
+  .contato-item,
+  .contato-item .arrow-icon {
+    transition: none;
+  }
+
+  .contato-item:hover,
+  .contato-item:hover .arrow-icon {
+    transform: none;
+  }
 }
 
 @media (max-width: 560px) {
+  .contato-grid {
+    padding-block: 3.5rem 4rem;
+  }
+
   .grid-trabalhos {
     padding-block: 3.5rem 4rem;
   }
